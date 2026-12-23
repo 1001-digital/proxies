@@ -167,7 +167,7 @@ Creates a proxies client.
 - **`detectDiamond`** — ERC-165 probe, then `facets()` fallback.
 - **`detectEip1967`** — reads impl slot `0x3608…3bc3`; optionally admin slot.
 - **`detectEip1967Beacon`** — reads beacon slot `0xa3f0…750d`, then `implementation()` on the beacon.
-- **`detectEip1822`** — reads PROXIABLE slot `0xc5f1…f8e2`.
+- **`detectEip1822`** — reads PROXIABLE slot `0xc5f1…bcf7`.
 - **`detectZeppelinOs`** — reads legacy ZeppelinOS slot `keccak256('org.zeppelinos.proxy.implementation')` (`0x7050…f8c3`); optionally admin slot. Pre-EIP-1967 upgradeable proxies — most prominently USDC's `FiatTokenProxy`.
 - **`detectEip1167`** — `eth_getCode`, matches minimal proxy bytecode (`363d3d…bf3`).
 - **`detectGnosisSafe`** — reads storage slot 0.

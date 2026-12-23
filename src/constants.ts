@@ -27,7 +27,7 @@ export const EIP1967_ADMIN_SLOT = '0xb53127684a568b3173ae13b9f8a6016e243e63b6e8e
 // ── EIP-1822 ──
 
 /** EIP-1822 UUPS PROXIABLE slot: `keccak256('PROXIABLE')`. */
-export const EIP1822_PROXIABLE_SLOT = '0xc5f16f0fcc7e328891200cdca4c1c57b2b360c12265401510d42209b5829f8e2'
+export const EIP1822_PROXIABLE_SLOT = '0xc5f16f0fcc639fa48a6947836d9850f504798523bf8c9a3a87d5876cf622bcf7'
 
 // ── ZeppelinOS (legacy, pre-EIP-1967) storage slots ──
 // Plain keccak256 of the label — no `- 1` decrement, unlike EIP-1967.
