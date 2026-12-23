@@ -6,7 +6,7 @@ import type { RawProxy } from '../types'
 /**
  * Detect an EIP-1967 beacon proxy.
  *
- * Reads the beacon slot (`0xa3f0…750d`); if non-zero, calls `implementation()`
+ * Reads the beacon slot (`0xa3f0…3d50`); if non-zero, calls `implementation()`
  * on the beacon contract. Returns `null` when the slot is empty or the beacon
  * call fails.
  */

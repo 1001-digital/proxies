@@ -6,7 +6,7 @@ import type { RawProxy } from '../types'
 /**
  * Detect an EIP-1967 transparent or UUPS proxy.
  *
- * Reads the implementation slot (`0x3608…3bc3`). If non-zero, reads the admin
+ * Reads the implementation slot (`0x3608…2bbc`). If non-zero, reads the admin
  * slot in parallel and attaches it when present.
  *
  * Returns `null` when the implementation slot is empty or malformed.
