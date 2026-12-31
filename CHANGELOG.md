@@ -1,5 +1,11 @@
 # @1001-digital/proxies
 
+## 0.2.2
+
+### Patch Changes
+
+- [#10](https://github.com/1001-digital/proxies/pull/10) [`af61d85`](https://github.com/1001-digital/proxies/commit/af61d856c4242e057ffb77c5577e1c10e59633fc) Thanks [@0xAkuti](https://github.com/0xAkuti)! - Correct `EIP1822_PROXIABLE_SLOT` to `keccak256('PROXIABLE')` (`0xc5f1…bcf7`). The previous value was a different slot, so `detectEip1822` never matched a real EIP-1822 proxy.
+
 ## 0.2.1
 
 ### Patch Changes
